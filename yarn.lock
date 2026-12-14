@@ -397,7 +397,7 @@ __metadata:
     nodemon: "npm:3.1.14"
     npm-run-all2: "npm:8.0.4"
     prettier: "npm:3.7.4"
-    tar: "npm:^7.4.3"
+    tar: "npm:^8.0.0"
     typescript: "npm:5.9.3"
     vitest: "npm:4.1.4"
     yargs: "npm:^18.0.0"
@@ -4993,6 +4993,13 @@ __metadata:
     minizlib: "npm:^3.1.0"
     yallist: "npm:^5.0.0"
   checksum: 10c0/1311f6be85a8157ac4c9147bae43e13923d2a1aae15e4aa1bd5239e4e03d2cf53cfe103dde7f35832fbb4c938b042856bc8e9a0afd29abd05e2d1608788c4fea
+  languageName: node
+  linkType: hard
+
+"tar@npm:^8.0.0":
+  version: 8.1.8
+  resolution: "tar@npm:8.1.8"
+  checksum: 10c0/e32426b6256d49d1247b6c0c9b641252d475281a4cbde9e9addba5049c18336747b7bbf2a30a17672f7247557584f8ba2599b14463aa9eaaab402930a1a038d5
   languageName: node
   linkType: hard
 
